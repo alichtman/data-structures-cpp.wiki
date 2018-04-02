@@ -15,7 +15,7 @@ Max num edges in Not Simple Graph = $\infty$ because self edges are allowed.
 
 Relationship between degree of graph and edges: $degree = 2m$
 
-**Graph Storage Implementations**
+**Graph Implementations**
 
 1. Edge List
 
@@ -73,10 +73,9 @@ Relationship between degree of graph and edges: $degree = 2m$
 
 	For each vertex, store an array of adjacenct vertices. Max size of array is $n - 1$.
 
-	$2m$ list nodes. (?)
-
-	Example:
 	![adj-list](https://ka-perseus-images.s3.amazonaws.com/cc82379521bd84738e86d6cf9552738ca9138420.png)
+
+	$2m$ list nodes. (?)
 
 	| Operation | Run Time  |
 	| ---	|	---	|

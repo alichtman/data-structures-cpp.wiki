@@ -1,6 +1,6 @@
 **Arrays**
 
-Given index, `O(1)` access. Cache optimized
+Given index, $O(1)$ access. Cache optimized
 1. Sorted Array -- Efficient find (Binary Search), inefficient insert/remove.
 1. Unsorted Array -- Inefficient find ($O(n)$), efficient insert/remove
 
@@ -9,11 +9,11 @@ Given index, `O(1)` access. Cache optimized
 There are two implementation strategies for a List.
 
 1. Linked List-based Implementation
-	+ insertAtFront in `O(1)` time if head pointer exists, and same for back if tail pointer exists.
+	+ insertAtFront in $O(1)$ time if head pointer exists, and same for back if tail pointer exists.
 2. Array-based Implementation
-	+ insertAtFront in `O(n)` because all the elements need to be shifted back.
+	+ insertAtFront in $O(n)$ because all the elements need to be shifted back.
 	+ Allocate extra space on the front and back of the array for front/back inserts and keep pointer to next "front" and "back" space. "Circular" array.
-	+ Array Resize by doubling array capacity and copying data over. O(n) every O(n) times for amortized O(1) per insert.
+	+ Array Resize by doubling array capacity and copying data over. $O(n)$ every $n$ times for amortized $O(1)$ per insert.
 
 	|     Methods     |  Linked List     |   Array    |
 	|      ----       |     ----         |    ----      |
