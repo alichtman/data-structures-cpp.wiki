@@ -151,7 +151,7 @@ void rotateLeftRight(AVL*& root) {
 	rotateRight(root);
 }
 
-rebalance(Node *&subtree) {
+void rebalance(Node *&subtree) {
   int balance = getBalanceFactor(subtree);
   int leftBalance = getBalanceFactor(subtree->left);
   int rightBalance = getBalanceFactor(subtree->right);
