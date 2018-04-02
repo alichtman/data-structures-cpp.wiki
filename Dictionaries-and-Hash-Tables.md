@@ -181,4 +181,5 @@ Needs three things:
 **Collision Avoidance Strategy Summary**
 
 Use Separate Chaining for large data sets.
+
 Use Linear Probing and Double Hashing for fast structure speed.
