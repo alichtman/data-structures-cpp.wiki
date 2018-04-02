@@ -110,3 +110,15 @@ Destructor in Base *should* be virtual.
 
 + Allow functions and classes to operate with generic class types
 + Checked at compile time
+
+**Iterators**
+
+Iterators allow us to traverse data regardless of underlying structure.
+
+Declared in `public` block of class.
+
+**Functors**
+
++ Objects that can be called like a function.
++ If it has an overloaded `()` operator, likely a functor.
++ Functors can track state (?)
