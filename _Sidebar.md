@@ -1,5 +1,5 @@
-# My menu
-* [What is this?][introduction]
+# Data Structures
+* [Introduction][introduction]
 * [C++ Notes][cpp_notes]
 * [Arrays, Lists, Stacks and Queues][arr_list_stack_queue]
 * [Priority Queues][priority_queues]
@@ -11,14 +11,14 @@
 * [Graph Implementations][graph_implementations]
 * [Graph Algorithms][graph_algorithms]
 
-[introduction]: https://github.com/alichtman/data-structures-cpp/wiki/What-is-this%3F
-[cpp_notes]: https://github.com/alichtman/data-structures-cpp/wiki/
-[arr_list_stack_queue]: https://github.com/alichtman/data-structures-cpp/wiki/
-[priority_queues]: https://github.com/alichtman/data-structures-cpp/wiki/
-[binary_search_trees]: https://github.com/alichtman/data-structures-cpp/wiki/
-[avl_red_black]: https://github.com/alichtman/data-structures-cpp/wiki/
-[b-tree_kd-tree]: https://github.com/alichtman/data-structures-cpp/wiki/
-[dicts_hash_tables]: https://github.com/alichtman/data-structures-cpp/wiki/
-[dsets]: https://github.com/alichtman/data-structures-cpp/wiki/
-[graph_implementations]: https://github.com/alichtman/data-structures-cpp/wiki/
-[graph_algorithms]: https://github.com/alichtman/data-structures-cpp/wiki/
+[introduction]: https://github.com/alichtman/data-structures-cpp/wiki/Data-Structures
+[cpp_notes]: https://github.com/alichtman/data-structures-cpp/wiki/General-CPP-Notes
+[arr_list_stack_queue]: https://github.com/alichtman/data-structures-cpp/wiki/Arrays,-Lists,-Stacks-and-Queues
+[priority_queues]: https://github.com/alichtman/data-structures-cpp/wiki/Priority-Queues
+[binary_search_trees]: https://github.com/alichtman/data-structures-cpp/wiki/Binary-Trees-and-BSTs
+[avl_red_black]: https://github.com/alichtman/data-structures-cpp/wiki/AVL-Trees-and-Red-Black-Trees
+[b-tree_kd-tree]: https://github.com/alichtman/data-structures-cpp/wiki/B-Trees-and-kD-Trees
+[dicts_hash_tables]: https://github.com/alichtman/data-structures-cpp/wiki/Dictionaries-and-Hash-Tables
+[dsets]: https://github.com/alichtman/data-structures-cpp/wiki/Disjoint-Sets
+[graph_implementations]: https://github.com/alichtman/data-structures-cpp/wiki/Graph-Implementations
+[graph_algorithms]: https://github.com/alichtman/data-structures-cpp/wiki/Graph-Algorithms
