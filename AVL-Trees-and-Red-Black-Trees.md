@@ -100,3 +100,7 @@ void rebalance(Node *&subtree) {
 2. Disadvantages
 	+ Not the fastest `find()` run time. Outperformed by hash tables.
 	+ AVL tree does not work well with disk seeks. Must be stored in memory, so not good for large data sets.
+
+## Red-Black Trees
+
+When you see "Red-Black Tree", you should think of an AVL Tree. They're both balanced BSTs.
