@@ -16,7 +16,7 @@
 
 [home]: https://github.com/alichtman/data-structures-cpp/wiki/
 [cpp_notes]: https://github.com/alichtman/data-structures-cpp/wiki/General-CPP-Notes
-[linked_lists]: https://github.com/alichtman/data-structures-cpp/wiki/Linked_Lists
+[linked_lists]: https://github.com/alichtman/data-structures-cpp/wiki/Linked-Lists
 [arr_list_stack_queue]: https://github.com/alichtman/data-structures-cpp/wiki/Arrays,-Lists,-Stacks-and-Queues
 [priority_queues]: https://github.com/alichtman/data-structures-cpp/wiki/Priority-Queues
 [trees]: https://github.com/alichtman/data-structures-cpp/wiki/Trees
