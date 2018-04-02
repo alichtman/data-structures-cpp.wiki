@@ -1,4 +1,4 @@
-## Trees
+## Binary Trees
 
 + Acyclic and connected.
 + Rooted, directed and ordered.
