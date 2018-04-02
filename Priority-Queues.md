@@ -1,6 +1,3 @@
-##### Priority Queues
----
-
 | Implementation	| insert() Run Time	| removeMin() Run Time |
 |	--- 			|	--- 			|	--- 				|
 |	Unsorted Array	|	Amortized O(1) -> insert at end, resize when full	|	O(n)		|
