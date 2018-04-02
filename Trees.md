@@ -129,7 +129,6 @@ void rotateRight(AVL*& root) {
 	updateHeight(root);
 }
 
-
 void rotateLeft(AVL*& root) {
 	AVL* origRoot = root;
 	root = root->right_;
@@ -139,7 +138,6 @@ void rotateLeft(AVL*& root) {
 	updateHeight(root->left_);
 	updateHeight(root);
 }
-
 
 void rotateRightLeft(AVL*& root) {
 	rotateRight(root->right_);
