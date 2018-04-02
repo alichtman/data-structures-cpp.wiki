@@ -1,6 +1,6 @@
 # Data Structures
 
-* [Introduction][introduction]
+* [What is this?][home]
 * [C++ Notes][cpp_notes]
 * [Arrays, Lists, Stacks and Queues][arr_list_stack_queue]
 * [Priority Queues][priority_queues]
@@ -12,7 +12,7 @@
 * [Graph Implementations][graph_implementations]
 * [Graph Algorithms][graph_algorithms]
 
-[introduction]: https://github.com/alichtman/data-structures-cpp/wiki/Data-Structures
+[home]: https://github.com/alichtman/data-structures-cpp/wiki/
 [cpp_notes]: https://github.com/alichtman/data-structures-cpp/wiki/General-CPP-Notes
 [arr_list_stack_queue]: https://github.com/alichtman/data-structures-cpp/wiki/Arrays,-Lists,-Stacks-and-Queues
 [priority_queues]: https://github.com/alichtman/data-structures-cpp/wiki/Priority-Queues
