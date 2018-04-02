@@ -1,4 +1,5 @@
 # Data Structures
+
 * [Introduction][introduction]
 * [C++ Notes][cpp_notes]
 * [Arrays, Lists, Stacks and Queues][arr_list_stack_queue]
